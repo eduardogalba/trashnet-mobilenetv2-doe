@@ -1,0 +1,24 @@
+{
+  "dataset_directory": "/workspace/data/raw/trashnet",
+  "expected_classes": [
+    "cardboard",
+    "glass",
+    "metal",
+    "paper",
+    "plastic",
+    "trash"
+  ],
+  "total_files": 2532,
+  "valid_images": 2527,
+  "invalid_images": 5,
+  "counts_by_class": {
+    "cardboard": 403,
+    "glass": 501,
+    "metal": 410,
+    "paper": 594,
+    "plastic": 482,
+    "trash": 137
+  },
+  "duplicate_image_rows": 6,
+  "duplicate_hash_groups": 3
+}

@@ -1,0 +1,40 @@
+experiment:
+  name: baseline
+  run_id: baseline_001
+  seed: 42
+
+paths:
+  project_root: /workspace
+  train_csv: data/splits/train.csv
+  validation_csv: data/splits/validation.csv
+  test_csv: data/splits/test.csv
+  results_dir: results
+  models_dir: models
+
+image:
+  height: 224
+  width: 224
+  channels: 3
+
+training:
+  batch_size: 16
+  max_epochs: 30
+  learning_rate: 0.001
+  early_stopping_patience: 5
+  reduce_lr_patience: 3
+  reduce_lr_factor: 0.5
+  min_learning_rate: 0.000001
+
+model:
+  backbone: MobileNetV2
+  imagenet_weights: true
+  trainable_backbone: false
+  dropout: 0.2
+
+augmentation:
+  level: light
+
+runtime:
+  deterministic_ops: true
+  cache_dataset: false
+  verbose: 1

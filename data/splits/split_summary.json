@@ -1,0 +1,49 @@
+{
+  "random_state": 42,
+  "source_manifest": "data/dataset_manifest_clean.csv",
+  "exclusions_file": "data/dataset_exclusions.csv",
+  "documented_exclusions": 3,
+  "requested_ratios": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15
+  },
+  "total_images": 2524,
+  "split_sizes": {
+    "train": 1766,
+    "validation": 379,
+    "test": 379
+  },
+  "class_distribution": {
+    "cardboard": {
+      "train": 282,
+      "validation": 61,
+      "test": 60
+    },
+    "glass": {
+      "train": 350,
+      "validation": 75,
+      "test": 76
+    },
+    "metal": {
+      "train": 286,
+      "validation": 62,
+      "test": 61
+    },
+    "paper": {
+      "train": 416,
+      "validation": 89,
+      "test": 89
+    },
+    "plastic": {
+      "train": 336,
+      "validation": 72,
+      "test": 72
+    },
+    "trash": {
+      "train": 96,
+      "validation": 20,
+      "test": 21
+    }
+  }
+}

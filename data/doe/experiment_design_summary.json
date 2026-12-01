@@ -1,0 +1,47 @@
+{
+  "design_type": "full_factorial_2^3",
+  "number_of_factors": 3,
+  "levels_per_factor": 2,
+  "number_of_treatments": 8,
+  "repetitions_per_treatment": 5,
+  "total_runs": 40,
+  "design_random_seed": 20261128,
+  "training_seeds": [
+    1103,
+    2207,
+    3301,
+    4409,
+    5501
+  ],
+  "factors": {
+    "learning_rate": {
+      "code": "A",
+      "low": 0.0001,
+      "high": 0.001
+    },
+    "dropout": {
+      "code": "B",
+      "low": 0.2,
+      "high": 0.5
+    },
+    "augmentation_level": {
+      "code": "C",
+      "low": "light",
+      "high": "strong"
+    }
+  },
+  "controlled_parameters": {
+    "backbone": "MobileNetV2",
+    "imagenet_weights": true,
+    "trainable_backbone": false,
+    "image_height": 224,
+    "image_width": 224,
+    "batch_size": 16,
+    "optimizer": "Adam",
+    "max_epochs": 30,
+    "early_stopping_patience": 5,
+    "response_variable": "validation_macro_f1"
+  },
+  "primary_response": "validation_macro_f1",
+  "test_set_used_during_doe": false
+}

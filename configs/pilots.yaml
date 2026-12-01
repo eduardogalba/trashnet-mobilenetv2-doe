@@ -1,0 +1,25 @@
+base_config: /workspace/configs/baseline.yaml
+results_dir: results/pilots
+models_dir: models/pilots
+
+pilots:
+  - run_id: pilot_001
+    seed: 1103
+    learning_rate: 0.0001
+    dropout: 0.2
+    augmentation_level: light
+    purpose: Verify the low learning-rate level.
+
+  - run_id: pilot_002
+    seed: 1103
+    learning_rate: 0.001
+    dropout: 0.5
+    augmentation_level: light
+    purpose: Verify the high dropout level at the high learning-rate level.
+
+  - run_id: pilot_003
+    seed: 1103
+    learning_rate: 0.001
+    dropout: 0.5
+    augmentation_level: strong
+    purpose: Verify the most aggressive regularization combination and strong augmentation.

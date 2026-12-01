@@ -1,0 +1,4 @@
+filepath,label,duplicate_of,reason,decision
+data/raw/trashnet/plastic/plastic332.jpg,plastic,data/raw/trashnet/glass/glass389.jpg,cross_class_exact_duplicate_with_incorrect_label,exclude
+data/raw/trashnet/metal/metal91.jpg,metal,data/raw/trashnet/glass/glass115.jpg,cross_class_exact_duplicate_with_incorrect_label,exclude
+data/raw/trashnet/plastic/plastic152.jpg,plastic,data/raw/trashnet/glass/glass176.jpg,cross_class_exact_duplicate_with_incorrect_label,exclude
