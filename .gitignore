@@ -25,3 +25,12 @@ results/*
 # OS
 .DS_Store
 Thumbs.db
+
+# Local backups
+backups/
+
+# Local NVIDIA/WSL library artifact
+libcuda.so.1
+
+# WSL/Linux trash
+.Trash-*/
