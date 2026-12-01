@@ -1,0 +1,12 @@
+base_config: /workspace/configs/baseline.yaml
+recommendation_file: /workspace/results/doe_analysis/recommended_treatment.json
+confirmation_summary: /workspace/results/confirmation/confirmation_summary.json
+confirmation_registry: /workspace/data/doe/confirmation_results.csv
+confirmation_fingerprint: /workspace/data/doe/confirmation_results_SHA256.json
+final_seed: 12107
+expected_treatment: T06
+expected_learning_rate: 0.001
+expected_dropout: 0.2
+expected_augmentation: strong
+output_dir: /workspace/results/final
+model_dir: /workspace/models/final

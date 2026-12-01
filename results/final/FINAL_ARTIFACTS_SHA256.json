@@ -1,0 +1,12 @@
+{
+  "results/final/config.yaml": "9cbd75cc1c45ebb52112f9937708c6350247ef93896852d39b550043d473dbc5",
+  "results/final/metrics.json": "d6c756a51090be84ab685615739ea8d289cedfc0a473bd4e4e99e600c641a963",
+  "results/final/history.csv": "6f89e2e85a16b7518de023c24133a09605fed146f415603f2ef041872560ef25",
+  "results/final/test_predictions.csv": "c0cb107a37cb96719689dba5f8fb21740e6b9345c6185b378f16b2daefff91c3",
+  "results/final/test_classification_report.csv": "b33c3159eeaabe8d7d1756d710b42ee8b45f38255da16ebd2115e18c4dc7f3d4",
+  "results/final/test_confusion_matrix.png": "599292942b166f9db9dd490560953a655e7bdbd16553dbeae0acc36144e74ff8",
+  "results/final/evaluation_manifest.json": "eac197308fa1128e3504bb25af3708ffd12adbf92a68578d1c6bd323c705bf69",
+  "models/final/mobilenetv2_t06.keras": "4b19c2bc8247a5b72aea589bd2f4eb98c92876fd60dacc7be64dc9a56e10cd20",
+  "data/splits/test.csv": "0d0e1806d00476cb5a364b579c90e5d035ee2c55cd56f13c48c73dd698fbe554",
+  "docs/DATASET_CARD.md": "901a584fd2e7cf3508839be1b2246efa906fa7dad940aa742925fd46c127b532"
+}
