@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# Raw dataset
+data/raw/
+
+# Generated split files should remain versioned
+# Do not ignore data/splits/
+
+# Models and experiment outputs
+models/*
+results/*
+
+# Preserve empty directories
+!models/.gitkeep
+!results/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
