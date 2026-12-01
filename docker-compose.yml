@@ -1,0 +1,33 @@
+services:
+  notebook:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    container_name: milestone2-notebook
+
+    ports:
+      - "127.0.0.1:8888:8888"
+
+    volumes:
+      - .:/workspace
+
+    working_dir: /workspace
+
+    environment:
+      TF_CPP_MIN_LOG_LEVEL: "1"
+      TF_FORCE_GPU_ALLOW_GROWTH: "true"
+      PYTHONPATH: "/workspace"
+
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities:
+                - gpu
+
+    shm_size: "2gb"
+
+    restart: unless-stopped
