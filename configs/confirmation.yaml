@@ -1,0 +1,15 @@
+base_config: /workspace/configs/baseline.yaml
+recommendation_file: /workspace/results/doe_analysis/recommended_treatment.json
+results_dir: results/confirmation
+models_dir: models/confirmation
+expected_treatment: T06
+expected_configuration:
+  learning_rate: 0.001
+  dropout: 0.2
+  augmentation_level: strong
+confirmation_seeds:
+  - 6607
+  - 7703
+  - 8807
+  - 9901
+  - 10103

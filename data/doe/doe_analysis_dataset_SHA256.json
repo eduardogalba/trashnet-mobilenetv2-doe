@@ -1,0 +1,13 @@
+{
+  "file": "doe_analysis_dataset.csv",
+  "sha256": "fce9146bf6011990654f6bbdb87d5263c8763f7f5b575e5ccd1927176740ee3a",
+  "rows": 40,
+  "unique_runs": 40,
+  "treatments": 8,
+  "observations_per_treatment": 5,
+  "source_hashes": {
+    "experiment_design.csv": "b39ee5d0ded352711d588cf5e67764a6be5a64fa6a57b43bb32ccae5e773353c",
+    "experiment_results.csv": "b7b495a15ad5d82055a89582bbc8f6febd323e8752eb2ecbc8dfffc6e9cbaf1d",
+    "experiment_design_summary.json": "e2554caed1d3e1114b48384d55401b517d618a3de9d7ed411121b9d83fae2d09"
+  }
+}
