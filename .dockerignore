@@ -1,0 +1,9 @@
+**
+!app/
+!app/**
+!.streamlit/
+!.streamlit/**
+!requirements-app.txt
+!models/
+!models/final/
+!models/final/mobilenetv2_t06.keras

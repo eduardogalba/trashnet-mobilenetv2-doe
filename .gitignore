@@ -1,8 +1,12 @@
-# Python
+# Local and temporary files
+*.log
+*.tmp
+
+# Python caches
 __pycache__/
 *.py[cod]
-.ipynb_checkpoints/
 .pytest_cache/
+.ipynb_checkpoints/
 
 # IDE
 .vscode/
@@ -14,12 +18,16 @@ data/raw/
 # Generated split files should remain versioned
 # Do not ignore data/splits/
 
-# Models and experiment outputs
+# Models
 models/*
-results/*
 
-# Preserve empty directories
-!models/.gitkeep
+# Include only the frozen final model
+!models/final/
+models/final/*
+!models/final/mobilenetv2_t06.keras
+
+# Experiment outputs
+results/*
 !results/.gitkeep
 
 # OS
