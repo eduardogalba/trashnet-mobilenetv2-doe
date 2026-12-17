@@ -2,6 +2,8 @@ from __future__ import annotations
 
 import streamlit as st
 
+from PIL import Image
+
 from app.constants import MODEL_PATH
 from app.inference import decode_upload, load_model, predict
 from app.recycling_guidance import get_recycling_guidance
@@ -17,6 +19,32 @@ st.set_page_config(
     layout="centered",
     initial_sidebar_state="collapsed",
 )
+
+
+# ---------------------------------------------------------------------
+# Image preview configuration
+# ---------------------------------------------------------------------
+
+PREVIEW_MAX_WIDTH = 420
+PREVIEW_MAX_HEIGHT = 300
+
+
+def create_image_preview(image: Image.Image) -> Image.Image:
+    """
+    Create a resized copy for the Streamlit preview.
+
+    The original image is preserved for model inference.
+    The aspect ratio is maintained.
+    """
+
+    preview = image.copy()
+
+    preview.thumbnail(
+        (PREVIEW_MAX_WIDTH, PREVIEW_MAX_HEIGHT),
+        Image.Resampling.LANCZOS,
+    )
+
+    return preview
 
 
 # ---------------------------------------------------------------------
@@ -288,10 +316,18 @@ if uploaded is not None:
             uploaded.getvalue()
         )
 
+        # -------------------------------------------------------------
+        # Standardized image preview
+        # -------------------------------------------------------------
+
+        preview_image = create_image_preview(
+            image
+        )
+
         st.image(
-            image,
+            preview_image,
             caption="Uploaded image",
-            use_container_width=True,
+            use_container_width=False,
         )
 
         identify = st.button(
